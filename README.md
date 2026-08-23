@@ -36,8 +36,6 @@ The site itself is a simple business/agency-style template with a Home, About, S
 
 ## 📸 Screenshots
 
-> Add your screenshots to a `screenshots/` folder in the repo root and update the paths below.
-
 | Home Page | About Page |
 |---|---|
 | <img width="1919" height="948" alt="image" src="https://github.com/user-attachments/assets/b026c39b-04ea-4a61-8610-d2a78fce7bf8" /> | <img width="1919" height="953" alt="image" src="https://github.com/user-attachments/assets/893832da-196f-4fa3-a544-bc826f5e8b77" />
