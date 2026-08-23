@@ -40,15 +40,13 @@ The site itself is a simple business/agency-style template with a Home, About, S
 
 | Home Page | About Page |
 |---|---|
-| <img width="1919" height="948" alt="image" src="https://github.com/user-attachments/assets/b026c39b-04ea-4a61-8610-d2a78fce7bf8" />
-| <img width="1919" height="953" alt="image" src="https://github.com/user-attachments/assets/893832da-196f-4fa3-a544-bc826f5e8b77" />
-|
+| <img width="1919" height="948" alt="image" src="https://github.com/user-attachments/assets/b026c39b-04ea-4a61-8610-d2a78fce7bf8" /> | <img width="1919" height="953" alt="image" src="https://github.com/user-attachments/assets/893832da-196f-4fa3-a544-bc826f5e8b77" />
+
 
 | Services Page | Products Page |
 |---|---|
-| <img width="1919" height="959" alt="image" src="https://github.com/user-attachments/assets/7a0c3f84-f3c0-4a1b-80b4-5893a68ddd81" />
- | <img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/ee994f77-0851-4a97-a065-d5b3f3a3063e" />
-|
+| <img width="1919" height="959" alt="image" src="https://github.com/user-attachments/assets/7a0c3f84-f3c0-4a1b-80b4-5893a68ddd81" /> | <img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/ee994f77-0851-4a97-a065-d5b3f3a3063e" />
+
 
 ---
 
